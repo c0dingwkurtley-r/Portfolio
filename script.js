@@ -31,16 +31,3 @@ navLinks.querySelectorAll("a").forEach((link) => {
     navLinks.classList.remove("active");
   });
 });
-
-// 3. Contact Form Demo Handler
-// (Replace this with a Formspree/Web3Forms action attribute when deploying)
-const contactForm = document.getElementById("contact-form");
-const formStatus = document.getElementById("form-status");
-
-contactForm.addEventListener("submit", (e) => {
-  e.preventDefault();
-  const name = document.getElementById("name").value.trim();
-
-  formStatus.textContent = `Thanks, ${name}! Your message has been recorded (connect Formspree to receive live emails).`;
-  contactForm.reset();
-});
