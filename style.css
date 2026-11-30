@@ -479,35 +479,4 @@ a:hover {
     display: flex;
   }
 
-  html, body {
-  overflow-x: hidden;
-  max-width: 100%;
-}
-
-body, .social-links, .card, .project-card p {
-  overflow-wrap: anywhere;
-  word-break: break-word;
-}
-
-.about-grid > *,
-.projects-grid > *,
-.skills-grid > * {
-  min-width: 0;
-}
-
-.project-header {
-  flex-wrap: wrap;
-}
-
-@media (max-width: 768px) {
-  .hero {
-    padding: 3.5rem 1rem;
-  }
-
-  .avatar-placeholder,
-  .avatar {
-    width: 180px;
-    height: 180px;
-  }
-}
 }
